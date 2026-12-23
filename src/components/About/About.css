@@ -1,0 +1,37 @@
+
+.about {
+  padding: 80px 10%;
+  background-color: white;
+}
+
+.about-content {
+  max-width: 750px;
+  margin: auto;
+}
+
+.about-content h2 {
+  font-size: 32px;
+  margin-bottom: 20px;
+  color: #171426;
+}
+
+.about-content p {
+  font-size: 16px;
+  line-height: 1.7;
+  color: #555;
+  margin-bottom: 15px;
+}
+
+@media (max-width: 768px) {
+  .about {
+    padding: 50px 6%;
+  }
+
+  .about-content h2 {
+    font-size: 27px;
+  }
+
+  .about-content p {
+    font-size: 15px;
+  }
+}
